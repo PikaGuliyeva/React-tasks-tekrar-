@@ -16,7 +16,13 @@ function Mode() {
   useEffect(() => {
     localStorage.setItem("mode", modeOn);
   }, [modeOn]);
-
+// function changeMode() {
+//     if (modeOn = true) {
+//       return "Light Mode"
+//     }else {
+//       return "Dark Mode"
+//     }
+// }
   return (
     <div
       style={{
@@ -33,6 +39,7 @@ function Mode() {
       <h2>Light-Dark Mode</h2>
 
       <h1>{modeOn ? "Light Mode" : "Dark Mode"}</h1>
+      /* {<button onclick= {changeMode}>{!modeOn}</button>} */
 
       <button onClick={() => setModeOn(!modeOn)}>
         {modeOn ? "Dark Mode" : "Light Mode"}
