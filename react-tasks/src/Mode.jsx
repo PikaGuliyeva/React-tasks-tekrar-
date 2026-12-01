@@ -39,7 +39,6 @@ function Mode() {
       <h2>Light-Dark Mode</h2>
 
       <h1>{modeOn ? "Light Mode" : "Dark Mode"}</h1>
-      /* {<button onclick= {changeMode}>{!modeOn}</button>} */
 
       <button onClick={() => setModeOn(!modeOn)}>
         {modeOn ? "Dark Mode" : "Light Mode"}
